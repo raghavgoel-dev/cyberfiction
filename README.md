@@ -21,8 +21,8 @@ Before running the project, you must download the required assets and place them
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd <project-folder>
+git clone https://github.com/raghavgoel-dev/cyberfiction.git
+cd cyberfiction
 ```
 
 ### 2. Download Project Assets
@@ -40,21 +40,6 @@ mkdir data
 ```
 
 ### 4. Extract/Copy Assets
-
-Place all downloaded assets inside the `data` folder so that the project structure looks similar to:
-
-```text
-project-root/
-│
-├── data/
-│   ├── asset1
-│   ├── asset2
-│   └── ...
-│
-├── src/
-├── index.html
-└── ...
-```
 
 > Important: The project will not function correctly unless all required assets are present inside the `data` directory.
 
